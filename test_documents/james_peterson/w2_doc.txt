@@ -1,0 +1,12 @@
+FORM W-2 WAGE AND TAX STATEMENT 2025
+==================================================
+c. Employer Name & Address:
+   AeroDynamics Inc.
+   100 Innovation Way, Seattle, WA 98101
+d. Employee SSN: ***-**-9876
+e. Employee Name: James H. Peterson
+f. Employee Address: 742 Evergreen Terrace, Springfield, OR
+--------------------------------------------------
+Box 1 Wages, Tips, Compensation: $110,400.00
+Box 2 Federal Income Tax Withheld: $24,120.00
+Box 3 Social Security Wages: $110,400.00

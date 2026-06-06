@@ -1,0 +1,13 @@
+METROPOLITAN FIRST UNION BANK
+==================================================
+ACCOUNT HOLDER: James H. Peterson
+BILLING ADDRESS: 742 Evergreen Terrace, Springfield, OR
+ACCOUNT NUMBER: *******9401
+STATEMENT PERIOD: 04/01/2026 to 04/30/2026
+--------------------------------------------------
+TRANSACTION LEDGER:
+--------------------------------------------------
+04/05/2026  DEPOSIT  AERODYNAMICS INC PAYROLL  +$9,200.00
+04/10/2026  WITHDRAW MORTGAGE AUTO-PAY         -$3,150.00
+04/15/2026  WITHDRAW SPRINGFIELD POWER CO      -$185.00
+04/28/2026  WITHDRAW WHOLE FOODS MARKET        -$340.50

@@ -1,0 +1,13 @@
+TEXAS GUARANTY TRUST BANK
+==================================================
+ACCOUNT HOLDER: Sarah Jenkins
+BILLING ADDRESS: 1012 Primrose Lane, Austin, TX
+ACCOUNT NUMBER: *******3320
+STATEMENT PERIOD: 04/01/2026 to 04/30/2026
+--------------------------------------------------
+TRANSACTION LEDGER:
+--------------------------------------------------
+04/01/2026  BALANCE FORWARD                    +$14,200.00
+04/05/2026  DEPOSIT  STARLIGHT BIOTECH PAY     +$9,000.00
+04/10/2026  WITHDRAW WATERMARK APARTMENTS      -$2,800.00
+04/18/2026  WITHDRAW HEB GROCERY               -$225.40

@@ -1,0 +1,12 @@
+FORM W-2 WAGE AND TAX STATEMENT 2025
+==================================================
+c. Employer Name & Address:
+   Starlight Biotech
+   800 Research Blvd, Austin, TX 78759
+d. Employee SSN: ***-**-4321
+e. Employee Name: Sarah Jenkins
+f. Employee Address: 1012 Primrose Lane, Austin, TX
+--------------------------------------------------
+Box 1 Wages, Tips, Compensation: $108,000.00
+Box 2 Federal Income Tax Withheld: $21,600.00
+Box 3 Social Security Wages: $108,000.00
