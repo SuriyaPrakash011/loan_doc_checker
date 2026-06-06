@@ -583,10 +583,21 @@ with st.sidebar.expander("➕ Add New Borrower Profile", expanded=False):
             st.success(f"Profile created for {new_name}!")
             st.rerun()
 
-st.sidebar.divider()
+# Try loading key from Streamlit Secrets
+default_key = ""
+try:
+    if "GEMINI_API_KEY" in st.secrets:
+        default_key = st.secrets["GEMINI_API_KEY"]
+except Exception:
+    pass
 
 st.sidebar.subheader("🔐 Cloud Verification (Optional)")
-gemini_key = st.sidebar.text_input("Gemini API Key", type="password", help="Provides full Multimodal OCR and advanced logical discrepancy analysis.")
+gemini_key = st.sidebar.text_input(
+    "Gemini API Key", 
+    value=default_key, 
+    type="password", 
+    help="Provides full Multimodal OCR and advanced logical discrepancy analysis."
+)
 if gemini_key:
     st.sidebar.success("Gemini API Integrated!")
 else:
